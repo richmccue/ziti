@@ -1,7 +1,7 @@
 # Ziti McCue - About Me Website
 
-Live website: https://richmccue.github.io/ziti/
-A hand-built HTML/CSS version of the Canva site at https://shark-4rlj28.my.canva.site/
+- Live website: https://richmccue.github.io/ziti/
+- A hand-built HTML/CSS version of the Canva site at https://shark-4rlj28.my.canva.site/
 
 ## Files
 
