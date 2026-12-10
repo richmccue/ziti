@@ -1,4 +1,4 @@
-# Ziti McCue - About Me site
+# Ziti McCue - About Me Website
 
 A hand-built HTML/CSS version of the Canva site at https://shark-4rlj28.my.canva.site/
 
